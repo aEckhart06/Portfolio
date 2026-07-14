@@ -12,12 +12,14 @@ function App() {
   return (
     <>
       <NavBar />
-      <Routes>
-        <Route path="/" element={<Landing />} />
-        <Route path="/newsletter" element={<PP_Newsletter />} />
-        <Route path="/raman-spec" element={<PP_RamanSpec />} />
-        <Route path="/unflipped" element={<PP_Unflipped />} />
-      </Routes>
+      <main className="page-content">
+        <Routes>
+          <Route path="/" element={<Landing />} />
+          <Route path="/newsletter" element={<PP_Newsletter />} />
+          <Route path="/raman-spec" element={<PP_RamanSpec />} />
+          <Route path="/unflipped" element={<PP_Unflipped />} />
+        </Routes>
+      </main>
       <Footer />
     </>
   )

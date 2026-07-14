@@ -1,0 +1,20 @@
+.projects {
+  padding: 96px 24px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.section-label {
+  margin-bottom: 48px;
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.projects-list > .project-card:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 48px;
+}

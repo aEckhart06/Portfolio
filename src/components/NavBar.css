@@ -1,0 +1,106 @@
+.navbar {
+  --nav-surface: rgba(14, 20, 29, 0.85);
+  --nav-border: #1b242f;
+  --nav-text: #eaf1f7;
+  --nav-text-dim: rgba(234, 241, 247, 0.65);
+  --nav-accent: #2f6fff;
+  --nav-accent-hover: #4c8cff;
+  --nav-accent-bg: rgba(47, 111, 255, 0.12);
+  --nav-accent-border: rgba(47, 111, 255, 0.4);
+
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 100;
+  margin: 0 auto;
+  max-width: 1126px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 24px;
+  border: 1px solid var(--nav-border);
+  border-radius: 999px;
+  background: var(--nav-surface);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.navbar-initials {
+  font-family: var(--heading);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  color: var(--nav-text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.navbar-initials:hover {
+  color: var(--nav-accent-hover);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-left: auto;
+}
+
+.navbar-link {
+  font-size: 15px;
+  color: var(--nav-text-dim);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.navbar-link:hover {
+  color: var(--nav-accent-hover);
+}
+
+.navbar-github {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--nav-accent-border);
+  background: var(--nav-accent-bg);
+  color: var(--nav-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-github:hover {
+  background: var(--nav-accent);
+  border-color: var(--nav-accent-hover);
+}
+
+.navbar-github svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    gap: 12px;
+    padding: 10px 16px;
+  }
+
+  .navbar-links {
+    gap: 16px;
+  }
+
+  .navbar-link {
+    font-size: 13px;
+  }
+}
