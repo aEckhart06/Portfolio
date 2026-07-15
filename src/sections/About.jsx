@@ -2,10 +2,19 @@ import { useScrollFade } from '../hooks/useScrollFade'
 import './About.css'
 
 const DEGREES = [
-  { degree: '[Degree — TBD]', institution: '[Institution — TBD]', period: '[Years — TBD]' },
+  { degree: 'Computer Science', institution: 'University of Georgia', period: 'May 2028' },
+  { degree: 'Physics', institution: 'University of Georgia', period: 'May 2028' },
 ]
 
-const BIO = '[Placeholder — 4-6 sentences on community contributions and aspirations to be added.]'
+const BIO = `
+    I am proud to be someone who seeks out 
+    challenges rather than waiting for perfect clarity. 
+    Whether learning a new domain, tackling an unfamiliar 
+    problem, or working in a fast-changing environment, I approach 
+    uncertainty with curiosity, structure, and a willingness to 
+    iterate. I believe that mindset defines me as a candidate 
+    and speaks lounder than any of my individual accomplishments ever could.
+    `
 
 const About = () => {
   const { ref, style } = useScrollFade()

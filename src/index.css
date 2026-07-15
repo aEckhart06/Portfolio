@@ -27,6 +27,7 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+ 
 
   @media (max-width: 1024px) {
     font-size: 16px;
@@ -41,11 +42,12 @@ body {
   max-width: 100%;
   margin: 0 auto;
   text-align: center;
-  border-inline: 1px solid var(--border);
+  /* border-inline: 1px solid var(--border); */
   min-height: 100svh;
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
+  margin-inline: 85px;
 }
 
 h1,
@@ -96,7 +98,7 @@ code {
 .dot-list {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: baseline;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -105,8 +107,8 @@ code {
 .dot-list li:not(:last-child)::after {
   content: '•';
   color: var(--accent);
-  margin: 0 10px;
-  font-size: 8px;
+  margin: 0 12px;
+  font-size: 20px;
 }
 
 .btn-accent {

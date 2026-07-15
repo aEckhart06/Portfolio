@@ -4,7 +4,7 @@
 }
 
 .about-inner {
-  max-width: 720px;
+  max-width: 100%;
   text-align: left;
   display: flex;
   flex-direction: column;

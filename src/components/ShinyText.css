@@ -1,3 +1,6 @@
 .shiny-text {
   display: inline-block;
+  padding: 0 0.12em;
+  margin: 0 -0.12em;
+  padding-bottom: 0.058em;
 }

@@ -2,7 +2,7 @@ import { useScrollFade } from '../hooks/useScrollFade'
 import ShinyText from '../components/ShinyText'
 import './Hero.css'
 
-const KEYWORDS = ['Data Engineer', 'Software Developer', 'Atlanta, GA']
+const KEYWORDS = ['Data Engineer', 'AI Developer', 'Athens, GA']
 
 const HERO_PHOTO_SRC = "src/assets/headshot.jpg"
 
