@@ -35,7 +35,7 @@ const NavBar = () => {
       </nav>
 
       <a
-        href="#"
+        href="https://github.com/aEckhart06"
         target="_blank"
         rel="noreferrer"
         className="navbar-github"
